@@ -1,2 +1,16 @@
-# Diabetes-Prediction
-# Developed a machine learning model to analyze patient data including age. BMI, blood glucose levels, and genetic markers  # Forecasted the likelihood of individuals developing diabetes to identify high-risk patients for carly intervention  # Created a system to personalize prevention strategies and reduce healthcare costs through risk prediction
+# Diabetes Prediction
+Predicts whether a person is likely to have diabetes. Team project (Charger Team).
+
+## Dataset
+100,000 records, 9 columns. 96,146 records after removing duplicates.
+
+## Approach
+- Data cleaning and visualization (Matplotlib, Seaborn)
+- 80/20 train-test split
+- Random Forest tuned with GridSearchCV (5-fold)
+
+## Result
+Test accuracy: **96.84%**
+
+## Tech Stack
+Python, Pandas, NumPy, scikit-learn, Matplotlib, Seaborn, Yellowbrick
